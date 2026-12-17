@@ -1,0 +1,684 @@
+{
+  "parameters": {
+    "apap_half": 2.5,
+    "ka": 2.4,
+    "ke0": 1.3,
+    "emax": 0.6,
+    "hill": 1.0,
+    "tissue_scale": 0.3,
+    "hydroxy_potency": 0.1,
+    "turnover_half": 2.0,
+    "diclofenac_ic50_um": 0.024,
+    "apap_slow_half": 0.0,
+    "apap_slow_share": 0.0
+  },
+  "peak_over_ec50_fit": 5.448536518249157,
+  "w_fit_raw": 0.48193092063381476,
+  "external_diclofenac_peak_observed_um": 0.39,
+  "model_diclofenac_peak_um": 0.258,
+  "summary_curve_diclofenac_peak_um": 0.30390005065000847,
+  "plasma_source": "hinz2003",
+  "qsp_layer": {
+    "parameters": {
+      "diclofenac_ic50_cox2_um": 0.024,
+      "diclofenac_ic50_cox1_um": 0.43,
+      "diclofenac_hill_cox2": 1.33,
+      "diclofenac_hill_cox1": 1.46,
+      "hydroxydiclofenac_ic50_cox2_um": 0.76,
+      "hydroxydiclofenac_ic50_cox1_um": 8.28,
+      "hydroxydiclofenac_hill_cox2": 2.7,
+      "apap_ic50_cox2_um": 25.8,
+      "apap_ic50_cox1_um": 113.7,
+      "apap_auc_um_h_per_1000mg": 416.1,
+      "tissue_partition": 0.3,
+      "tissue_half_h": 2.0,
+      "apap_peripheral_scale": 1.0,
+      "cox1_share": 0.2,
+      "cox2_half_h": 4.0,
+      "feedback": 0.0,
+      "sens_half_h": 1.0,
+      "sens_k": 1.0,
+      "resolution_rate_per_h": 0.0
+    },
+    "measured_parameters": 7,
+    "derived_parameters": 3,
+    "plasma_source": "hinz2003",
+    "tissue": {
+      "observed_site_pge2_ratio": 0.35235066345974336,
+      "model_site_pge2_ratio": 0.39418913770824193,
+      "implied_paracetamol_site_potency": 1.216912525891091,
+      "cox1_share_bound": 0.37545742905795193
+    },
+    "piroxicam": {
+      "half_h": 45.0,
+      "peak_um": 6.0359136864342835,
+      "ic50_cox1_um": 2.4,
+      "hill_cox1": 0.75647079736603,
+      "by_potency": {
+        "wba": {
+          "ic50_cox2_um": 7.9,
+          "hill_cox2": 1.0140220710540726,
+          "median_error_6h": 2.547650044150436,
+          "error_6h": [
+            0.5098563588532996,
+            3.2959365455752536
+          ],
+          "within_1_at_all_visits": {
+            "pathway": 3,
+            "pathway_with_resolution": 1
+          }
+        },
+        "whma": {
+          "ic50_cox2_um": 0.17,
+          "hill_cox2": 0.37287357629536766,
+          "median_error_6h": 0.8047997234573225,
+          "error_6h": [
+            -0.6760714619115653,
+            2.2018396230042896
+          ],
+          "within_1_at_all_visits": {
+            "pathway": 128,
+            "pathway_with_resolution": 100
+          }
+        }
+      }
+    },
+    "ledger": [
+      {
+        "parameter": "diclofenac_ic50_cox2_um",
+        "value": 0.024,
+        "low": 0.01,
+        "high": 0.038,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "diclofenac_ic50_cox1_um",
+        "value": 0.43,
+        "low": 0.17,
+        "high": 0.69,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "diclofenac_hill_cox2",
+        "value": 1.33,
+        "low": 1.0,
+        "high": 1.7,
+        "sampling": "uniform",
+        "status": "derived"
+      },
+      {
+        "parameter": "diclofenac_hill_cox1",
+        "value": 1.46,
+        "low": 1.0,
+        "high": 1.9,
+        "sampling": "uniform",
+        "status": "derived"
+      },
+      {
+        "parameter": "hydroxydiclofenac_ic50_cox2_um",
+        "value": 0.76,
+        "low": 0.7,
+        "high": 0.82,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "hydroxydiclofenac_ic50_cox1_um",
+        "value": 8.28,
+        "low": 6.42,
+        "high": 10.14,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "hydroxydiclofenac_hill_cox2",
+        "value": 2.7,
+        "low": 1.0,
+        "high": 3.2,
+        "sampling": "uniform",
+        "status": "derived"
+      },
+      {
+        "parameter": "apap_ic50_cox2_um",
+        "value": 25.8,
+        "low": 22.2,
+        "high": 29.4,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "apap_ic50_cox1_um",
+        "value": 113.7,
+        "low": 79.3,
+        "high": 148.1,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "apap_auc_um_h_per_1000mg",
+        "value": 416.1,
+        "low": 358.1,
+        "high": 474.1,
+        "sampling": "uniform",
+        "status": "measured"
+      },
+      {
+        "parameter": "tissue_partition",
+        "value": 0.3,
+        "low": 0.1,
+        "high": 1.0,
+        "sampling": "log_uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "tissue_half_h",
+        "value": 2.0,
+        "low": 0.5,
+        "high": 12.0,
+        "sampling": "log_uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "apap_peripheral_scale",
+        "value": 1.0,
+        "low": 0.5,
+        "high": 1.5,
+        "sampling": "uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "cox1_share",
+        "value": 0.2,
+        "low": 0.0,
+        "high": 0.5,
+        "sampling": "uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "cox2_half_h",
+        "value": 4.0,
+        "low": 1.0,
+        "high": 12.0,
+        "sampling": "log_uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "feedback",
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.9,
+        "sampling": "uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "sens_half_h",
+        "value": 1.0,
+        "low": 1.0,
+        "high": 24.0,
+        "sampling": "log_uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "sens_k",
+        "value": 1.0,
+        "low": 0.1,
+        "high": 10.0,
+        "sampling": "log_uniform",
+        "status": "assumed"
+      },
+      {
+        "parameter": "resolution_rate_per_h",
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.5,
+        "sampling": "uniform",
+        "status": "exploratory"
+      }
+    ],
+    "robustness": {
+      "pathway": {
+        "samples": 5,
+        "admissible_across_samples": [
+          246,
+          257
+        ],
+        "within_1_across_samples": [
+          2,
+          3
+        ],
+        "within_0p5_across_samples": [
+          0,
+          0
+        ],
+        "median_advantage_across_samples": [
+          -0.059077064997630546,
+          -0.028000990380313482
+        ],
+        "pooled_sets": 10000,
+        "pooled_admissible": 1255,
+        "pooled_within_1": 12,
+        "pooled_within_0p5": 0,
+        "pooled_within_1_favoring_combination": 12,
+        "pooled_within_1_median_advantage": 0.3267337283215257,
+        "resampled_admissible": 273,
+        "resampled_within_1": 2,
+        "resampled_within_0p5": 0,
+        "resampled_within_1_favoring_combination": 2,
+        "resampled_median_advantage": -0.09003000271873272,
+        "resampled_share_with_positive_advantage": 0.32967032967032966,
+        "structures": {
+          "kang2008_summary_curves": {
+            "admissible": 181,
+            "within_1": 0,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 0,
+            "median_advantage": -0.24219257288163387,
+            "within_1_median_advantage": null
+          },
+          "mechanistic_metabolite_kinetics": {
+            "admissible": 236,
+            "within_1": 0,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 0,
+            "median_advantage": -0.19110178415523155,
+            "within_1_median_advantage": null
+          },
+          "kinetics_fitted_to_measured_curves": {
+            "admissible": 244,
+            "within_1": 3,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 3,
+            "median_advantage": -0.05944322069564831,
+            "within_1_median_advantage": 0.3828597493360985
+          },
+          "second_reading_of_plasma_curves": {
+            "admissible": 258,
+            "within_1": 3,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 3,
+            "median_advantage": -0.057406518482166546,
+            "within_1_median_advantage": 0.37579419928919816
+          },
+          "paracetamol_two_phase": {
+            "admissible": 259,
+            "within_1": 3,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 3,
+            "median_advantage": -0.07555978370244142,
+            "within_1_median_advantage": 0.3545581553353407
+          }
+        }
+      },
+      "pathway_with_resolution": {
+        "samples": 5,
+        "admissible_across_samples": [
+          251,
+          272
+        ],
+        "within_1_across_samples": [
+          36,
+          52
+        ],
+        "within_0p5_across_samples": [
+          0,
+          0
+        ],
+        "median_advantage_across_samples": [
+          0.19512608206134535,
+          0.20921767872060895
+        ],
+        "pooled_sets": 10000,
+        "pooled_admissible": 1320,
+        "pooled_within_1": 204,
+        "pooled_within_0p5": 0,
+        "pooled_within_1_favoring_combination": 200,
+        "pooled_within_1_median_advantage": 0.13787252159804425,
+        "resampled_admissible": 273,
+        "resampled_within_1": 31,
+        "resampled_within_0p5": 0,
+        "resampled_within_1_favoring_combination": 24,
+        "resampled_median_advantage": 0.14575894674297799,
+        "resampled_share_with_positive_advantage": 0.8058608058608059,
+        "structures": {
+          "kang2008_summary_curves": {
+            "admissible": 200,
+            "within_1": 12,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 8,
+            "median_advantage": 0.09275459584107898,
+            "within_1_median_advantage": 0.07859693798247747
+          },
+          "mechanistic_metabolite_kinetics": {
+            "admissible": 231,
+            "within_1": 17,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 14,
+            "median_advantage": 0.13802807135320316,
+            "within_1_median_advantage": 0.10927327258545227
+          },
+          "kinetics_fitted_to_measured_curves": {
+            "admissible": 258,
+            "within_1": 35,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 35,
+            "median_advantage": 0.20493500961693623,
+            "within_1_median_advantage": 0.12876573562608035
+          },
+          "second_reading_of_plasma_curves": {
+            "admissible": 270,
+            "within_1": 36,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 35,
+            "median_advantage": 0.20419925892571433,
+            "within_1_median_advantage": 0.13854235847949536
+          },
+          "paracetamol_two_phase": {
+            "admissible": 280,
+            "within_1": 35,
+            "within_0p5": 0,
+            "within_1_favoring_combination": 34,
+            "median_advantage": 0.19923471100548168,
+            "within_1_median_advantage": 0.12408499736640821
+          }
+        }
+      }
+    },
+    "metabolite_model": {
+      "absorption_rate_per_h": 2.2023891665430293,
+      "lag_h": 0.7999999930571426,
+      "diclofenac_elimination_rate_per_h": 1.296766317859375,
+      "aceclofenac_elimination_rate_per_h": 0.49510512897138953,
+      "hydroxyaceclofenac_elimination_rate_per_h": 0.2100446001696804,
+      "hydroxydiclofenac_elimination_rate_per_h": 0.0912035763894665,
+      "aceclofenac_scale_ug_ml": 10.667966860899845,
+      "hydroxyaceclofenac_scale_ug_ml": 6.494228444186855,
+      "diclofenac_scale_ug_ml": 0.3372071277323289,
+      "hydroxydiclofenac_scale_ug_ml": 0.042090541809779634,
+      "hydroxyaceclofenac_first_pass_share": 0.7786003338885094,
+      "diclofenac_first_pass_share": 0.444452823682784,
+      "hydroxydiclofenac_first_pass_share": 0.9999999999999999
+    },
+    "measured_kinetics": {
+      "absorption_rate_per_h": 1.7808827100388573,
+      "lag_h": 0.23805370371363818,
+      "aceclofenac_fast_half_h": 0.9820167506410024,
+      "aceclofenac_slow_half_h": 6.115502473378581,
+      "aceclofenac_slow_share": 0.06540621765255983,
+      "diclofenac_elimination_half_h": 0.10000000000000002,
+      "hydroxydiclofenac_elimination_half_h": 6.119958545640708,
+      "diclofenac_first_pass_share": 0.11625102277348333,
+      "hydroxydiclofenac_first_pass_share": 0.2706630179235451,
+      "diclofenac_slow_share": 0.008037070996212776,
+      "diclofenac_slow_half_h": 7.610589853122281,
+      "aceclofenac_rmse_over_peak": 0.03340751264834513,
+      "diclofenac_rmse_over_peak": 0.03709765795457878,
+      "hydroxydiclofenac_rmse_over_peak": 0.07058779544042942
+    },
+    "formation_limited_kinetics": {
+      "absorption_rate_per_h": 2.239548817064493,
+      "lag_h": 0.23284207876907678,
+      "aceclofenac_fast_half_h": 1.1490254430636526,
+      "aceclofenac_slow_half_h": 7.711264073320706,
+      "aceclofenac_slow_share": 0.0923247867658738,
+      "diclofenac_elimination_half_h": 0.10000000000000002,
+      "hydroxydiclofenac_elimination_half_h": 7.1778741720681065,
+      "diclofenac_first_pass_share": 0.05153102881742751,
+      "hydroxydiclofenac_first_pass_share": 0.26791127331461034,
+      "diclofenac_slow_share": 0.0,
+      "diclofenac_slow_half_h": null,
+      "aceclofenac_rmse_over_peak": 0.05543615198119037,
+      "diclofenac_rmse_over_peak": 0.0757537694502924,
+      "hydroxydiclofenac_rmse_over_peak": 0.07846054283406001
+    },
+    "external_curves": {
+      "paracetamol_plasma_rmse_um": 3.191540270239579,
+      "paracetamol_plasma_max_abs_difference_um": 5.208191320710576,
+      "paracetamol_cox2_mean_abs_difference": 0.03937627369722792,
+      "paracetamol_cox2_max_abs_difference": 0.08415197126983298,
+      "paracetamol_cox1_mean_abs_difference": 0.06507042498623615,
+      "paracetamol_cox1_max_abs_difference": 0.10701824679416871,
+      "paracetamol_measured_um_at_24h": 1.6,
+      "paracetamol_model_um_at_24h": 0.16807743707821113,
+      "paracetamol_two_phase": {
+        "fast_half_h": 1.9478685185260751,
+        "slow_half_h": 4.47,
+        "slow_share": 0.19139826265661133,
+        "plasma_rmse_um": 2.9160607062578188,
+        "model_um_at_24h": 0.6094859878297698
+      },
+      "tissue_ratio_first_reading": 0.35235066345974336,
+      "tissue_ratio_second_reading": 0.3470621468128514
+    },
+    "nsaid_tissue": {
+      "celecoxib_pge2_wba": {
+        "observed": 0.5151831594440033,
+        "model": 0.5235796452648672,
+        "model_at_low_partition": 0.6913119131371863,
+        "model_at_high_partition": 0.3359307749458441,
+        "implied_site_partition": 0.3159763296571913,
+        "in_sampled_range": true
+      },
+      "celecoxib_pge2_whma": {
+        "observed": 0.5151831594440033,
+        "model": 0.4108665884971652,
+        "model_at_low_partition": 0.571394442776931,
+        "model_at_high_partition": 0.25879154004744376,
+        "implied_site_partition": 0.14654421144148225,
+        "in_sampled_range": true
+      },
+      "celecoxib_txb2": {
+        "observed": 0.9022437219891137,
+        "model": 0.5509036622271732,
+        "model_at_low_partition": 0.6654710517424733,
+        "model_at_high_partition": 0.4193389612794813,
+        "implied_site_partition": 0.0030585713565079984,
+        "in_sampled_range": false
+      },
+      "ibuprofen_pge2_wba": {
+        "observed": 0.1805295004528657,
+        "model": 0.2064935834291232,
+        "model_at_low_partition": 0.34287411352701647,
+        "model_at_high_partition": 0.1083468998465021,
+        "implied_site_partition": 0.3903311007304857,
+        "in_sampled_range": true
+      },
+      "ibuprofen_pge2_whma": {
+        "observed": 0.1805295004528657,
+        "model": 0.29255295985905216,
+        "model_at_low_partition": 0.465333215695594,
+        "model_at_high_partition": 0.15408026308423595,
+        "implied_site_partition": 0.7567649774861961,
+        "in_sampled_range": true
+      },
+      "ibuprofen_txb2": {
+        "observed": 0.1893728619784011,
+        "model": 0.19454275356329745,
+        "model_at_low_partition": 0.33818398391808757,
+        "model_at_high_partition": 0.09604170509149576,
+        "implied_site_partition": 0.3150240897322025,
+        "in_sampled_range": true
+      }
+    },
+    "total_parameters": 19,
+    "findings": {
+      "scan_total": 216,
+      "scan_calibratable": 118,
+      "scan_admissible": 41,
+      "admissible_min_tissue_partition": 0.3,
+      "combo_error_24": [
+        1.5623780676401433,
+        2.763348020898624
+      ],
+      "heldout_rmse": [
+        0.7922087273656903,
+        1.5366239250338771
+      ],
+      "day1_advantage": [
+        -0.2738097823186151,
+        0.32582815207683435
+      ],
+      "shared_rate_admissible": 22,
+      "shared_rate_heldout_rmse": [
+        0.5942666939283624,
+        1.2133977200558004
+      ],
+      "shared_rate_day1_advantage": [
+        -0.21998843790698816,
+        0.5724202488094675
+      ],
+      "shared_rate_para_error_24_when_combo_within_half_point": [
+        -1.6321443055826643,
+        -0.7299405543383277
+      ],
+      "shared_rate_piroxicam_error_24_when_combo_within_half_point": [
+        -0.9311343018311119,
+        -0.7135475445207697
+      ]
+    },
+    "populations": {
+      "pathway": {
+        "sampled_parameters": 18,
+        "sets": 2000,
+        "calibratable": 1021,
+        "admissible": 255,
+        "piroxicam_calibratable": 218,
+        "piroxicam_from_wba_potency_within_1": 3,
+        "piroxicam_from_whma_potency_within_1": 128,
+        "lowest_tenth_heldout_rmse": 26,
+        "paracetamol_within_0p5": 7,
+        "combination_within_0p5": 1,
+        "piroxicam_within_0p5": 37,
+        "all_arms_within_0p5": 0,
+        "paracetamol_within_1": 255,
+        "combination_within_1": 5,
+        "piroxicam_within_1": 215,
+        "all_arms_within_1": 3,
+        "admissible_share": 0.1275,
+        "day1_advantage_q025": -0.21557533948334257,
+        "day1_advantage_median": -0.059077064997630546,
+        "day1_advantage_q975": 0.22355359837066538,
+        "share_with_positive_advantage": 0.32941176470588235,
+        "combo_error_24": [
+          0.47669952591170817,
+          2.7578395899587846
+        ],
+        "heldout_rmse": [
+          0.404967978742708,
+          1.5528837443315804
+        ],
+        "best_fit_day1_advantage": [
+          0.21689943118052124,
+          0.44182199114126713
+        ],
+        "best_fit_day1_advantage_median": 0.3765682058302932,
+        "best_fit_positive": 3,
+        "most_influential_for_w": [
+          "sens_half_h",
+          "sens_k",
+          "cox1_share"
+        ]
+      },
+      "pathway_with_resolution": {
+        "sampled_parameters": 19,
+        "sets": 2000,
+        "calibratable": 784,
+        "admissible": 266,
+        "piroxicam_calibratable": 254,
+        "piroxicam_from_wba_potency_within_1": 1,
+        "piroxicam_from_whma_potency_within_1": 100,
+        "lowest_tenth_heldout_rmse": 27,
+        "paracetamol_within_0p5": 49,
+        "combination_within_0p5": 81,
+        "piroxicam_within_0p5": 16,
+        "all_arms_within_0p5": 0,
+        "paracetamol_within_1": 131,
+        "combination_within_1": 210,
+        "piroxicam_within_1": 76,
+        "all_arms_within_1": 36,
+        "admissible_share": 0.133,
+        "day1_advantage_q025": -0.08737018281469412,
+        "day1_advantage_median": 0.2037381683243079,
+        "day1_advantage_q975": 0.35217630976716024,
+        "share_with_positive_advantage": 0.9360902255639098,
+        "combo_error_24": [
+          -0.9390080612214156,
+          2.5853151301761725
+        ],
+        "heldout_rmse": [
+          0.28572606371192427,
+          1.6935258958254134
+        ],
+        "best_fit_day1_advantage": [
+          -0.00792208663419785,
+          0.3152316828949388
+        ],
+        "best_fit_day1_advantage_median": 0.1365738877995583,
+        "best_fit_positive": 35,
+        "most_influential_for_w": [
+          "sens_half_h",
+          "sens_k",
+          "cox1_share"
+        ]
+      }
+    },
+    "piroxicam_half_h": 45.0,
+    "reference_peak_over_ec50": 1.4496253080098422,
+    "reference_w_fit": 0.9499045983261598,
+    "reduced_limit_w_fit": 0.4819309206338148,
+    "reduced_limit_max_suppression_difference": 1.6653345369377348e-15,
+    "step_halving_w_difference": 2.8557493118253063e-05
+  },
+  "checks": {
+    "prior_four_thresholds_within_0p02_percentage_points": true,
+    "break_even_auc_equality": true,
+    "step_halving_parity_and_calibration": true,
+    "physical_states_and_scores": true,
+    "matched_paracetamol_ratio": true,
+    "source_denominators": true,
+    "source_rescue_percent_roundtrip": true,
+    "above_label_excluded_from_frontier": true,
+    "physical_grid_thresholds": true,
+    "dispersions_cannot_all_be_standard_errors": true,
+    "comparator_recovery_reproduces_fitted_visits": true,
+    "qsp_reduces_to_semi_mechanistic_model": true,
+    "qsp_states_physical": true,
+    "qsp_step_halving": true,
+    "qsp_fitted_visits_reproduced": true,
+    "qsp_population_covers_ledger_ranges": true,
+    "qsp_robustness_reference_matches_population": true
+  },
+  "dt_h": 0.05,
+  "w0_step_halving_absolute_difference": 3.727407907705427e-05,
+  "seed": 20261207,
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.2",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8"
+  },
+  "input_sha256": {
+    "aceclofenac_pk.csv": "ff045360a22f1522abc72790cab62ba85be701a1e300291624666c8cc8024eb5",
+    "endodontic_pain.csv": "5eda1d4111a2f75fcf6fbdea005a5b345509dd9273c42fe6f5d38033689820cf",
+    "endodontic_reported_reduction.csv": "575495dea5852d83ae6844069fa29dcfaf8324c4d15e5b62691adc922287085a",
+    "endodontic_reported_tests.csv": "6bcc9c238d0dc9b69433156d08ef1978f488aca4c444980d8f375478a37ba107",
+    "evidence_sources.csv": "207f816d93231b8371358aef972a7b1efc0141b2530c6b416a52cace9c274bf6",
+    "hinz2003_pk_summary.csv": "bc60882a5a32cbc2ffa87b9e65432d45ba989b8e8c6f0d14bddd1db14516c226",
+    "hinz2003_plasma.csv": "b1f2dfaf8967b4b7e54e60ebf67d1d413483947fb637b83bd812b7222a96f253",
+    "hinz2008_paracetamol.csv": "71a8044229fdb9742d8f1be7a6079c11549e6f0b50fc08c2ae180b8d6792a2ca",
+    "khan2002_tissue.csv": "4eaa6724756a658f15a3a6ff1b69c6198ac88f7e44e76b13b4eedfc125b0a9a1",
+    "lee2007_tissue_pge2.csv": "eaabfc7d1b3c1cd32b0d66fbddba868e9346b9054159db34b593d89ee48cf6bd",
+    "oa_flare.csv": "805180c9654d1d20891a2ea7ca26b98ed39f9a495019234bf2322f691c02076f",
+    "piroxicam_pk.csv": "cb7ee97781c6d5a4783c23d45f1f90d3abcc8d74909a0ba54c5538249835e05f",
+    "piroxicam_whole_blood.csv": "eda801cd85cdeee7b32556c79faa1a90dae3c641f8ed5df62a8c62ddf233d735",
+    "qsp_exvivo.csv": "bb7e688a707c956d986f2d21e0089ca5707cab7e2e4efff30495a5525eb471af",
+    "qsp_parameters.csv": "7abd5d82859dab84e95e34ffbb4ca1bfee978d205d708bfb93a593202ec4efa2",
+    "rescue_dental_6h.csv": "91c4c3eb4ed3c96d6f31c45bf67f439e08ed5dadbccbf2e77d91872ae13180c5",
+    "risk_of_bias.csv": "a3cc05be28ed4eaedac5d2af7d47d2ea2b9e0b36f5bc4af8cf7c5b1e7a689689",
+    "safe2_safety.csv": "e3b50b1300e56f0bb5e4e8c927519322072d300f7b23fb8cb2b186ac045d8b61",
+    "second_reading.csv": "0bfa13b4d836a8bf7cee45694ab35533651858560c84dee0206959f1b146adec",
+    "tissue_check_drugs.csv": "f696a522fd6da56e6374b3ff491d53a4b4fc89c450efddd1f02abfcdf738ad3c"
+  }
+}

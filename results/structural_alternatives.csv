@@ -1,0 +1,6 @@
+structure,delay_half_h,transient_fraction,recovery_rate_per_h,predicted_6,predicted_12,predicted_24,observed_24,error_24,repeated_day1_advantage,rate_at_upper_bound,max_abs_error_at_fitted_visits
+transient_6h_fit,,0.48193092,0,3.5,3.1203924,3.4040323,0.97,2.4340323,0.050694729,False,0
+delayed_3h,3,0.22080942,0.18938085,3.5,1.9,0.88880356,0.97,-0.081196443,0.8024771,False,2.220446e-16
+delayed_6h,6,0.26638526,0.27034925,3.5,1.9,0.69321582,0.97,-0.27678418,0.84125003,False,2.220446e-16
+delayed_12h,12,0.29010596,0.44488723,3.5,1.9,0.53951293,0.97,-0.43048707,0.86960693,False,8.8817842e-16
+delayed_24h,24,0.30200941,0.80117635,3.5,1.9,0.44902256,0.97,-0.52097744,0.88637168,False,2.220446e-16

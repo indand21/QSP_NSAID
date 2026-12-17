@@ -1,0 +1,17 @@
+arm_a,arm_b,time_h,reported,locator
+placebo,piroxicam20,6,p<0.01,Results: all interventional groups versus placebo at 6 hours
+placebo,combo325_100,6,p<0.01,Results: all interventional groups versus placebo at 6 hours
+placebo,para650,6,p<0.01,Results: all interventional groups versus placebo at 6 hours
+placebo,piroxicam20,12,p<0.05,Results: groups II and III versus the other two groups
+placebo,combo325_100,12,p<0.05,Results: groups II and III versus the other two groups
+para650,piroxicam20,12,p<0.05,Results: groups II and III versus the other two groups
+para650,combo325_100,12,p<0.05,Results: groups II and III versus the other two groups
+placebo,piroxicam20,24,p<0.05,Results: groups II and III versus the other two groups
+placebo,combo325_100,24,p<0.05,Results: groups II and III versus the other two groups
+para650,piroxicam20,24,p<0.05,Results: groups II and III versus the other two groups
+para650,combo325_100,24,p<0.05,Results: groups II and III versus the other two groups
+piroxicam20,combo325_100,6,p>0.05,Results: no significant difference between groups II and III at any interval
+piroxicam20,combo325_100,12,p>0.05,Results: no significant difference between groups II and III at any interval
+piroxicam20,combo325_100,24,p>0.05,Results: no significant difference between groups II and III at any interval
+placebo,para650,12,p>0.05,Results: no significant difference between groups I and IV at 12 and 24 hours
+placebo,para650,24,p>0.05,Results: no significant difference between groups I and IV at 12 and 24 hours

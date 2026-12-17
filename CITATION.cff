@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or its extracted data, please cite the repository as below."
+title: "QSP_NSAID: a quantitative systems pharmacology analysis of aceclofenac with paracetamol after endodontic instrumentation"
+abstract: >-
+  Code, extracted study data and results for a pathway model of prostanoid pharmacology
+  after endodontic instrumentation, a reduced exposure-response model, an identifiability
+  analysis of published aggregate pain data, and the design of a trial that would resolve
+  the open question. No individual patient records are included.
+type: software
+authors:
+  # Replace this placeholder with the author names before the repository is cited.
+  - name: "The QSP_NSAID authors"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/indand21/QSP_NSAID"
+keywords:
+  - quantitative systems pharmacology
+  - pharmacokinetic-pharmacodynamic model
+  - identifiability
+  - endodontic pain
+  - aceclofenac
+  - paracetamol
+  - acetaminophen
+  - cyclooxygenase

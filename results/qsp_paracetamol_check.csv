@@ -1,0 +1,8 @@
+row,peak_um,max_cox2_inhibition,max_cox1_inhibition,hours_above_cox2_ic50,note
+published_ex_vivo,,0.83,0.56,5,Five volunteers after 1000 mg. The hours are a lower bound.
+peak_implied_by_cox2_inhibition,128.40588,,,,Ex vivo IC50 times i / (1 - i).
+peak_implied_by_cox1_inhibition,133.89091,,,,Ex vivo IC50 times i / (1 - i).
+model_reference,63.3642,0.7106462,0.35786003,4.55,One-compartment model at the ledger values.
+model_highest_exposure_in_ledger,99.798615,0.79458372,0.46744385,6.25,Bioavailability at its upper and body weight at its lower ledger bound.
+model_exposure_matched,131.1484,0.83561476,0.53563102,7.25,Plasma concentration multiplied so that the peak equals the mean implied peak.
+hill_slope_needed_at_model_peak,63.3642,1.7647011,,,Slope that would reproduce each published inhibition at the modeled peak. Blank means no slope can.

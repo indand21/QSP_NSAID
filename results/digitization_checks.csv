@@ -1,0 +1,16 @@
+file,column,points_in_first_reading,points_read_twice,mean_absolute_difference,max_absolute_difference,time_of_max_difference,units_per_pixel,max_difference_in_pixels
+hinz2003_plasma.csv,diclofenac_um,14,14,0.0012142857,0.004,0.667,0.0043,0.93023256
+hinz2003_plasma.csv,hydroxydiclofenac_um,14,14,0.0043571429,0.016,0.667,0.0057,2.8070175
+hinz2008_paracetamol.csv,paracetamol_um,9,9,0.35555556,0.6,10,0.655,0.91603053
+hinz2008_paracetamol.csv,cox1_activity_pct,9,9,0.33333333,0.5,0.25,0.777,0.64350064
+hinz2008_paracetamol.csv,cox2_activity_pct,9,9,0.32222222,0.5,0.75,0.778,0.64267352
+lee2007_tissue_pge2.csv,placebo_pg_ml,9,7,4.5714286,12,80,7.145,1.6794962
+lee2007_tissue_pge2.csv,paracetamol_1000mg_pg_ml,9,9,4.8888889,10,140,7.145,1.3995801
+lee2007_tissue_pge2.csv,rofecoxib_50mg_pg_ml,9,2,14.5,16,180,7.145,2.2393282
+lee2007_tissue_pge2.csv,ketorolac_30mg_pg_ml,9,9,5.5555556,12,180,7.145,1.6794962
+khan2002_tissue.csv,placebo_pge2_pg_ml,12,12,0.91666667,3,20,2.345,1.2793177
+khan2002_tissue.csv,celecoxib_200mg_pge2_pg_ml,12,11,3.8181818,7,240,2.345,2.9850746
+khan2002_tissue.csv,ibuprofen_600mg_pge2_pg_ml,12,12,0,0,20,2.345,0
+khan2002_tissue.csv,placebo_txb2_pg_ml,12,12,2.9166667,10,120,4.97,2.0120724
+khan2002_tissue.csv,celecoxib_200mg_txb2_pg_ml,12,11,4.4545455,14,80,4.97,2.8169014
+khan2002_tissue.csv,ibuprofen_600mg_txb2_pg_ml,12,12,5.0833333,15,140,4.97,3.0181087

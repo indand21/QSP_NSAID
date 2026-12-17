@@ -1,0 +1,7 @@
+# Normalize to LF in the repository and in the working tree, so that the input
+# hashes recorded in results/run_summary.json hold on every platform.
+* text=auto eol=lf
+
+*.png binary
+*.pdf binary
+*.zip binary

@@ -1,0 +1,5 @@
+regimen,start_h,end_h,effective_input_threshold
+C350,0,24,0.13372366
+C350,48,72,0.14188222
+C350q8,0,24,0.090323143
+C350q8,48,72,0.093547523

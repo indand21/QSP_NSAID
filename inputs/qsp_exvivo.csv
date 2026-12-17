@@ -1,0 +1,17 @@
+check,published_relation,published_value,unit,source,note
+paracetamol_1000mg_tmax_h,=,1.25,h,S27,Time of the maximal plasma concentration. Mean of five volunteers (SE 0.48).
+paracetamol_1000mg_peak_um,=,104.8,micromol/L,S27,"Mean of individual maximal plasma concentrations (SE 24.0). The model value is the peak of the mean curve, which is lower because individual peaks fall at different times. The measured mean curve peaks at 88."
+paracetamol_1000mg_terminal_half_h,=,4.47,h,S27,"Terminal half-life (SE 0.58). It describes the decline after 10 h, when the concentration is below 9 micromol/L. The model keeps the 2.5 h of its central paracetamol model, which fits the measured mean curve to 10 h."
+paracetamol_1000mg_max_cox2_inhibition,=,0.832,fraction,S27,Maximal ex vivo inhibition of cyclooxygenase-2 (SE 0.065) at 1.65 h.
+paracetamol_1000mg_max_cox1_inhibition,=,0.558,fraction,S27,Maximal ex vivo inhibition of cyclooxygenase-1 (SE 0.049) at 0.95 h.
+paracetamol_1000mg_mean_cox2_inhibition_0p25_5h,=,0.662,fraction,S27,"Mean ex vivo inhibition of cyclooxygenase-2 over the five samples from 0.25 to 5 h (SE 0.047). It is an unweighted mean over the sampling times, as the measured time course confirms, and the model value is computed the same way."
+paracetamol_1000mg_mean_cox1_inhibition_0p25_5h,=,0.374,fraction,S27,"Mean ex vivo inhibition of cyclooxygenase-1 over the five samples from 0.25 to 5 h (SE 0.044). It is an unweighted mean over the sampling times, as the measured time course confirms, and the model value is computed the same way."
+paracetamol_1000mg_mean_cox2_inhibition_0p25_24h,=,0.475,fraction,S27,"Mean ex vivo inhibition of cyclooxygenase-2 over the eight samples from 0.25 to 24 h (SE 0.021). It is an unweighted mean over the sampling times, as the measured time course confirms, and the model value is computed the same way."
+paracetamol_1000mg_mean_cox1_inhibition_0p25_24h,=,0.298,fraction,S27,"Mean ex vivo inhibition of cyclooxygenase-1 over the eight samples from 0.25 to 24 h (SE 0.047). It is an unweighted mean over the sampling times, as the measured time course confirms, and the model value is computed the same way."
+paracetamol_1000mg_hours_above_cox2_ic50,>=,5,h,S27,Plasma concentration stayed at or above the in vitro IC50 for cyclooxygenase-2 for at least 5 h.
+aceclofenac_100mg_max_cox1_inhibition_measured,=,0.362,fraction,S3,Measured maximal ex vivo inhibition of thromboxane B2 generation (SE 0.049) at 2.1 h in twelve volunteers.
+aceclofenac_100mg_peak_cox1_inhibition_calculated,=,0.464,fraction,S3,Calculated by the authors from the mean individual peak of 0.39 micromol/L and the in vitro curve. Not a measurement.
+aceclofenac_100mg_peak_cox2_inhibition_calculated,=,0.976,fraction,S3,Calculated by the authors from the mean individual peak of 0.39 micromol/L and the in vitro curve. Not a measurement.
+aceclofenac_100mg_steady_state_trough_cox2_inhibition_calculated,=,0.798,fraction,S3,Calculated by the authors for diclofenac at the trough of a 12-hour interval at steady state.
+aceclofenac_100mg_steady_state_peak_cox2_inhibition_calculated,=,0.972,fraction,S3,Calculated by the authors for diclofenac at the peak of a 12-hour interval at steady state.
+aceclofenac_100mg_diclofenac_um_at_24h,=,0.014,micromol/L,S3,Diclofenac concentration stated in the text for 24 h after the dose.

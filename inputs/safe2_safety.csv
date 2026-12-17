@@ -1,0 +1,5 @@
+endpoint,reported_count,group_n,source
+All treatment-emergent events,21,150,Narrative total and Table 2 total
+Abnormal renal function,3,150,Table 2 AP column
+Elevated liver enzymes,5,150,Table 2 AP column
+Abdominal pain,2,150,Table 2 AP column

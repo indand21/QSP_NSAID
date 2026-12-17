@@ -1,0 +1,9 @@
+study,dose_mg,n,rescued,source_value,source_note
+Qi2012,0,60,48,80.0%,Unique integer consistent with one-decimal percentage
+Qi2012,650,241,110,45.6%,Unique integer consistent with one-decimal percentage
+Qi2012,1000,239,70,29.3%,Unique integer consistent with one-decimal percentage
+Yue2013_II,0,80,57,57,Time-to-rescue total including one before two hours
+Yue2013_II,650,158,82,82,Standard immediate-release arm only
+Lyngstad2021,0,50,35,35,Table 2 patients taking rescue
+Lyngstad2021,500,50,33,33,Table 2 patients taking rescue
+Lyngstad2021,1000,50,27,27,Table 2 patients taking rescue

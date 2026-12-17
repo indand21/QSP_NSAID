@@ -1,0 +1,9 @@
+arm,time_h,observed,model,error_model_minus_observed,use
+para650,0,7.9,7.9,0,baseline_input
+para650,6,3.9,3.9,-4.4408921e-16,calibration
+para650,12,3.3,3.4181855,0.11818548,temporal_holdout
+para650,24,2.9,3.7677723,0.86777228,temporal_holdout
+combo325_100,0,8.1,8.1,0,baseline_input
+combo325_100,6,3.5,3.5,0,calibration
+combo325_100,12,1.9,3.1203924,1.2203924,temporal_holdout
+combo325_100,24,0.97,3.4040323,2.4340323,temporal_holdout

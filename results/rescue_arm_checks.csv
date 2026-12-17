@@ -1,0 +1,9 @@
+study,dose_mg,n,rescued,source_value,source_note,modeled_effect_relative_to_650,fitted_effect_scaled_dose,fitted_linear_dose_per_650,leave_study_out_conditional,observed_fraction,conditional_error
+Qi2012,0,60,48,80.0%,Unique integer consistent with one-decimal percentage,0,0.68442061,0.70019672,0.8,0.8,0
+Qi2012,650,241,110,45.6%,Unique integer consistent with one-decimal percentage,1,0.40102,0.45295338,0.66549975,0.45643154,0.20906822
+Qi2012,1000,239,70,29.3%,Unique integer consistent with one-decimal percentage,1.0831845,0.377778,0.3214495,0.65244528,0.29288703,0.35955825
+Yue2013_II,0,80,57,57,Time-to-rescue total including one before two hours,0,0.76032566,0.7415574,0.7125,0.7125,0
+Yue2013_II,650,158,82,82,Standard immediate-release arm only,1,0.49477182,0.50427473,0.38341599,0.51898734,-0.13557135
+Lyngstad2021,0,50,35,35,Table 2 patients taking rescue,0,0.80041272,0.80226186,0.7,0.7,0
+Lyngstad2021,500,50,33,33,Table 2 patients taking rescue,0.93945359,0.5706887,0.64630003,0.38805637,0.66,-0.27194363
+Lyngstad2021,1000,50,27,27,Table 2 patients taking rescue,1.0831845,0.52889858,0.45143811,0.34190679,0.54,-0.19809321

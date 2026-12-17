@@ -1,0 +1,9 @@
+quantity,value,unit,source,note
+ic50_cox1_um,2.4,micromol/L,S35,Human whole-blood assay for cyclooxygenase-1.
+ic80_cox1_um,15,micromol/L,S35,Same assay. The ratio of IC80 to IC50 gives the Hill slope.
+ic50_cox2_wba_um,7.9,micromol/L,S35,Human whole-blood assay for cyclooxygenase-2 with lipopolysaccharide. The same kind of assay as the potencies of diclofenac and paracetamol.
+ic80_cox2_wba_um,31,micromol/L,S35,Same assay.
+ic50_cox2_whma_um,0.17,micromol/L,S35,William Harvey modified assay with A549 cells as the source of cyclooxygenase-2. It differs 46-fold from the whole-blood value.
+ic80_cox2_whma_um,7.0,micromol/L,S35,Same assay.
+peak_ug_ml_after_20mg,2,ug/mL,S18,Mean peak plasma concentration after a single 20 mg dose.
+molar_mass_g_mol,331.35,g/mol,,Molar mass of piroxicam.

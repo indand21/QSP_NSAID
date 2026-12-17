@@ -1,0 +1,13 @@
+arm,time_h,reported_percent_reduction
+placebo,6,13.50
+placebo,12,46.91
+placebo,24,47.19
+piroxicam20,6,58.20
+piroxicam20,12,73.40
+piroxicam20,24,86
+combo325_100,6,56.70
+combo325_100,12,76
+combo325_100,24,88
+para650,6,50.60
+para650,12,58
+para650,24,63

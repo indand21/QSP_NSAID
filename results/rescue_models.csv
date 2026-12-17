@@ -1,0 +1,3 @@
+model,participants,arms,studies,beta,beta_se,odds_ratio_650_vs_placebo,ci_low,ci_high,deviance,df,lack_of_fit_p,aic_without_binomial_constants
+effect_scaled_dose,928,8,3,-1.1753793,0.18329558,0.30870188,0.21553357,0.44214388,20.537,4,0.0003911229,1218.8792
+linear_dose_per_650,928,8,3,-1.0369796,0.14361934,0.35452387,0.26754339,0.46978238,9.0537038,4,0.059771069,1207.3959

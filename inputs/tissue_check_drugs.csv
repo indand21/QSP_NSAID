@@ -1,0 +1,3 @@
+drug,dose_mg,doses_h_before_surgery,molar_mass_g_mol,cmax_ug_ml_per_dose,tmax_h,half_life_h,ic50_cox1_um,ic80_cox1_um,ic50_cox2_wba_um,ic80_cox2_wba_um,ic50_cox2_whma_um,ic80_cox2_whma_um,pk_source,potency_source,note
+celecoxib,200,8;1,381.37,0.705,2.8,11.2,1.2,28,0.83,6.0,0.34,3.0,S37,S35,Single 200 mg dose in 36 fasting healthy subjects: peak 705 ng/mL (CV 38%) at 2.8 h and effective half-life 11.2 h.
+ibuprofen,600,8;1,206.28,52.3,1.7,2.0,7.6,58,7.2,67,20,150,S39; S38,S35,"Single 600 mg dose in 17 healthy volunteers: mean peak 58, 45 and 54 ug/mL at 1.4, 2.1 and 1.6 h for three brands. The mean of the three is used. Half-life 2 h from the prescribing information. A peak scaled by dose from 45 ug/mL after 800 mg in a combination-tablet label would be 33.75 ug/mL."

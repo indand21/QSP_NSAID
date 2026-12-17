@@ -1,0 +1,9 @@
+endpoint,assumed_within_person_correlation,point_estimate,ci_low,ci_high
+time_weighted_pain_difference,0,1.0825,0.82746147,1.3375385
+time_weighted_pain_difference,0.3,1.0825,0.7471637,1.4178363
+time_weighted_pain_difference,0.6,1.0825,0.68267976,1.4823202
+time_weighted_pain_difference,0.9,1.0825,0.62723961,1.5377604
+time_weighted_baseline_referenced_relief,0,1.2825,0.85070953,1.7142905
+time_weighted_baseline_referenced_relief,0.3,1.2825,0.91063552,1.6543645
+time_weighted_baseline_referenced_relief,0.6,1.2825,0.98217124,1.5828288
+time_weighted_baseline_referenced_relief,0.9,1.2825,1.0764924,1.4885076

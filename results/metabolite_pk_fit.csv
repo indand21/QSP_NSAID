@@ -1,0 +1,17 @@
+species,statistic,published,model,relative_error,used_in_fit,sequential_only
+aceclofenac,cmax_ug_ml,7.1,6.9199533,-0.025358684,True,7.1038224
+aceclofenac,tmax_h,1.5,1.6742327,0.11615512,True,0.89043379
+aceclofenac,auc_0_24,21,21.546391,0.026018611,True,20.988698
+aceclofenac,terminal_half_h,1.4,1.4,5.1159077e-13,False,1.4
+hydroxyaceclofenac,cmax_ug_ml,5,4.3770567,-0.12458866,True,3.8760715
+hydroxyaceclofenac,tmax_h,2.6,2.2062683,-0.15143527,True,3.5544463
+hydroxyaceclofenac,auc_0_24,26.8,30.614185,0.14232035,True,34.57109
+hydroxyaceclofenac,terminal_half_h,3.3,3.3082838,0.0025102426,False,3.3201186
+diclofenac,cmax_ug_ml,0.09,0.089989298,-0.00011891445,True,0.088985307
+diclofenac,tmax_h,1.6,1.5996805,-0.00019971829,True,0.90754977
+diclofenac,auc_0_24,0.26,0.26003108,0.00011954044,True,0.26296473
+diclofenac,terminal_half_h,1,1.3999993,0.39999935,False,1.4
+hydroxydiclofenac,cmax_ug_ml,0.04,0.036681209,-0.082969783,True,0.032745586
+hydroxydiclofenac,tmax_h,2.4,2.3082887,-0.038213038,True,4.7425919
+hydroxydiclofenac,auc_0_24,0.37,0.40347636,0.090476658,True,0.45196899
+hydroxydiclofenac,terminal_half_h,7.6,7.6,5.3290705e-15,False,7.6168677

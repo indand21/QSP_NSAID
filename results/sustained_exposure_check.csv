@@ -1,0 +1,5 @@
+response_assumption,half_life_source,half_life_h,reduction_at_6h,predicted_12,observed_12,error_12,predicted_24,observed_24,error_24
+saturated_response,none,,0.50963126,2.0565217,2.1,-0.043478261,1.8652174,1.1,0.76521739
+proportional_to_concentration,Ishizaki1979,37.5,0.50963126,2.2808852,2.1,0.18088522,2.4138524,1.1,1.3138524
+proportional_to_concentration,Hobbs1983,45,0.50963126,2.2451977,2.1,0.14519774,2.3346058,1.1,1.2346058
+proportional_to_concentration,Verbeeck1986,50,0.50963126,2.2271051,2.1,0.12710511,2.2933038,1.1,1.1933038

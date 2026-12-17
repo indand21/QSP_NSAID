@@ -1,0 +1,11 @@
+hypothesis,definition,mechanism_present,sets,admissible,combo_error_24_min,combo_error_24_max,heldout_rmse_min,day1_advantage_min,day1_advantage_max
+site_retention,site half-time of 6 h or longer,False,108,29,1.5623781,2.763348,0.93238019,-0.27380978,0.32582815
+site_retention,site half-time of 6 h or longer,True,108,12,1.6587707,2.3109854,0.79220873,-0.09133477,0.12547031
+cox2_feedback,half or more of induction depends on prostaglandin E2,False,72,13,1.8976409,2.763348,0.98165184,-0.27380978,0.28881702
+cox2_feedback,half or more of induction depends on prostaglandin E2,True,144,28,1.5623781,2.6880492,0.79220873,-0.23667494,0.32582815
+slow_sensitization,sensitization half-time of 6 h or longer,False,72,35,1.6587707,2.763348,0.79220873,-0.27380978,0.12547031
+slow_sensitization,sensitization half-time of 6 h or longer,True,144,6,1.5623781,2.1006766,0.93238019,0.19422466,0.32582815
+peripheral_paracetamol,paracetamol at whole-blood potency at the site,False,108,24,1.5623781,2.763348,0.93238019,-0.076027034,0.32582815
+peripheral_paracetamol,paracetamol at whole-blood potency at the site,True,108,17,1.6587707,2.7160843,0.79220873,-0.27380978,-0.011916475
+shared_resolution_rate,one resolution rate above zero for all three drugs,False,9,5,2.3126701,2.7448598,1.0843779,-0.27380978,-0.076027034
+shared_resolution_rate,one resolution rate above zero for all three drugs,True,54,22,-0.21565602,2.4860508,0.59426669,-0.21998844,0.57242025
